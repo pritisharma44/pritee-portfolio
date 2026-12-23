@@ -1,5 +1,5 @@
 import { FaInstagram, FaLinkedinIn, FaTwitter } from "react-icons/fa";
-import profileImage from "../assets/profile_image_1.png";
+import profileImage from "../assets/profile_image_new.jpeg";
 import { Link } from "react-scroll";
 
 export default function Hero() {
@@ -89,7 +89,7 @@ export default function Hero() {
               Let's Connect
             </Link>
             <a
-              href="/pritee-portfolio/Pritee_Sharma_CV.pdf"
+              href="/pritee-portfolio/PRITEE_SHARMA_CV.pdf"
               download
               className="rounded-lg border border-white/20 px-6 py-3 font-semibold text-gray-200 transition hover:-translate-y-0.5 hover:border-white/50 hover:bg-white/5"
             >

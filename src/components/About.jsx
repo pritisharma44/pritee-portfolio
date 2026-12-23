@@ -1,5 +1,5 @@
 import { FaDownload } from "react-icons/fa";
-import profileImage from "../assets/profile_image.jpg";
+import profileImage from "../assets/profile_image_new.jpeg";
 
 export default function About() {
   return (
@@ -72,7 +72,7 @@ export default function About() {
               </p>
             </div>
             <a
-              href="/pritee-portfolio/Pritee_Sharma_CV.pdf"
+              href="/pritee-portfolio/PRITEE_SHARMA_CV.pdf"
               download
               className="mt-7 inline-flex items-center gap-2 rounded-lg bg-orange-500 px-5 py-3 font-semibold text-white shadow-lg shadow-orange-500/20 transition hover:-translate-y-0.5 hover:bg-orange-400"
             >
